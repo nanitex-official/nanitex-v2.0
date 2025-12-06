@@ -103,8 +103,8 @@ export function SuccessProjects() {
                 {projects.map((project, idx) => (
                     <div key={idx} className={`project-card w-full md:w-screen min-h-screen md:h-screen flex items-center justify-center bg-background border-b md:border-b-0 md:border-r border-black/5 relative py-20 md:py-0`}>
                         {/* Background Gradient/Image */}
-                        <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-5`} />
-                        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white/0 via-white/50 to-white/90 pointer-events-none" />
+                        <div className={`absolute inset-0 bg-linear-to-br ${project.gradient} opacity-5`} />
+                        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,var(--tw-gradient-stops))] from-white/0 via-white/50 to-white/90 pointer-events-none" />
 
                         <div className="relative z-10 max-w-4xl w-full px-6 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
                             {/* Text Content */}
@@ -127,8 +127,8 @@ export function SuccessProjects() {
                             </div>
 
                             {/* Visual/Image Placeholder */}
-                            <div className="order-1 md:order-2 aspect-video bg-gradient-to-br from-black/5 to-black/0 rounded-2xl border border-black/10 p-8 relative overflow-hidden group shadow-lg shadow-black/5 hover:shadow-xl hover:shadow-primary/20 animate-target transition-all duration-300 transform hover:scale-105">
-                                <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-20 group-hover:opacity-40 transition-opacity duration-500`} />
+                            <div className="order-1 md:order-2 aspect-video bg-linear-to-br from-black/5 to-black/0 rounded-2xl border border-black/10 p-8 relative overflow-hidden group shadow-lg shadow-black/5 hover:shadow-xl hover:shadow-primary/20 animate-target transition-all duration-300 transform hover:scale-105">
+                                <div className={`absolute inset-0 bg-linear-to-br ${project.gradient} opacity-20 group-hover:opacity-40 transition-opacity duration-500`} />
                                 <div className="w-full h-full bg-white/40 rounded-lg flex items-center justify-center border border-white/20">
                                     <span className="text-black/20 font-bold text-xl md:text-2xl uppercase tracking-widest">Project Preview</span>
                                 </div>

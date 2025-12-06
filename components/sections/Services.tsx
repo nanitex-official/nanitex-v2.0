@@ -306,7 +306,7 @@ export function Services() {
 
             <div className="max-w-7xl mx-auto px-6 relative z-10">
                 <div className="mb-16 text-center">
-                    <h2 className="service-text text-secondary text-primary font-medium tracking-wide uppercase mb-4">What We Do</h2>
+                    <h2 className="service-text text-primary font-medium tracking-wide uppercase mb-4">What We Do</h2>
                     <h3 className="service-text text-3xl md:text-5xl font-bold text-foreground">
                         Empowering Growth with <span className="text-primary">Smart IT Services</span>
                     </h3>

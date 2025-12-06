@@ -68,7 +68,7 @@ export function Footer() {
             <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-primary/8 blur-[120px] rounded-full pointer-events-none opacity-50" />
 
             {/* Background Gradient Line */}
-            <div className="footer-gradient-line absolute top-0 left-1/2 -translate-x-1/2 w-full h-[1px] bg-gradient-to-r from-transparent via-primary/50 to-transparent" />
+            <div className="footer-gradient-line absolute top-0 left-1/2 -translate-x-1/2 w-full h-px bg-linear-to-r from-transparent via-primary/50 to-transparent" />
 
             <div className="max-w-7xl mx-auto px-6 relative z-10">
                 {/* Main Footer Content */}

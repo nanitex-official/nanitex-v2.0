@@ -216,13 +216,13 @@ export function WorkFlow() {
 
                 <div className="relative pt-10" ref={stepsRef}>
                     {/* Connector Line (Desktop) */}
-                    <div className="absolute top-[3.5rem] left-0 w-full h-[2px] hidden md:block overflow-hidden">
+                    <div className="absolute top-14 left-0 w-full h-0.5 hidden md:block overflow-hidden">
                         {/* Background Dashed Line */}
                         <div className="absolute w-full h-full border-t-2 border-dashed border-black/10" />
                         {/* Animated Fill Line */}
-                        <div className="connector-fill absolute w-full h-full bg-gradient-to-r from-primary/40 via-primary/60 to-primary/40 -translate-y-[1px]" />
+                        <div className="connector-fill absolute w-full h-full bg-linear-to-r from-primary/40 via-primary/60 to-primary/40 -translate-y-px" />
                         {/* Moving Pulse */}
-                        <div className="connector-pulse absolute w-32 h-2 bg-gradient-to-r from-transparent via-primary to-transparent -translate-y-[1px] blur-sm" style={{ left: '-10%' }} />
+                        <div className="connector-pulse absolute w-32 h-2 bg-linear-to-r from-transparent via-primary to-transparent -translate-y-px blur-sm" style={{ left: '-10%' }} />
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">

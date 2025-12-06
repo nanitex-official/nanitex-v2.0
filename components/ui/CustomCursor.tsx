@@ -94,17 +94,17 @@ export function CustomCursor() {
 
         const links = document.querySelectorAll("a, button");
         links.forEach((link) => {
-            link.addEventListener("mouseenter", handleLinkHover);
-            link.addEventListener("mouseleave", handleLinkLeave);
+            (link as HTMLElement).addEventListener("mouseenter", handleLinkHover as EventListener);
+            (link as HTMLElement).addEventListener("mouseleave", handleLinkLeave as EventListener);
         });
 
         return () => {
             window.removeEventListener("mousemove", moveCursor);
-            document.removeEventListener("mouseenter", handleLinkHover, true);
-            document.removeEventListener("mouseleave", handleLinkLeave, true);
+            document.removeEventListener("mouseenter", handleLinkHover as EventListener, true);
+            document.removeEventListener("mouseleave", handleLinkLeave as EventListener, true);
             links.forEach((link) => {
-                link.removeEventListener("mouseenter", handleLinkHover);
-                link.removeEventListener("mouseleave", handleLinkLeave);
+                (link as HTMLElement).removeEventListener("mouseenter", handleLinkHover as EventListener);
+                (link as HTMLElement).removeEventListener("mouseleave", handleLinkLeave as EventListener);
             });
         };
     }, []);
@@ -114,21 +114,21 @@ export function CustomCursor() {
             {/* Dot - Innermost cursor */}
             <div
                 ref={dotRef}
-                className="fixed w-2 h-2 bg-primary rounded-full pointer-events-none z-[9999] -translate-x-1/2 -translate-y-1/2 hidden md:block"
+                className="fixed w-2 h-2 bg-primary rounded-full pointer-events-none z-9999 -translate-x-1/2 -translate-y-1/2 hidden md:block"
                 style={{ top: 0, left: 0 }}
             />
 
             {/* Main Cursor Circle */}
             <div
                 ref={cursorRef}
-                className="fixed w-6 h-6 border-2 border-primary rounded-full pointer-events-none z-[9999] -translate-x-1/2 -translate-y-1/2 hidden md:block"
+                className="fixed w-6 h-6 border-2 border-primary rounded-full pointer-events-none z-9999 -translate-x-1/2 -translate-y-1/2 hidden md:block"
                 style={{ top: 0, left: 0 }}
             />
 
             {/* Follower Circle - Glow effect */}
             <div
                 ref={followerRef}
-                className="fixed w-10 h-10 border border-primary/50 rounded-full pointer-events-none z-[9998] -translate-x-1/2 -translate-y-1/2 hidden md:block"
+                className="fixed w-10 h-10 border border-primary/50 rounded-full pointer-events-none z-9998 -translate-x-1/2 -translate-y-1/2 hidden md:block"
                 style={{
                     top: 0,
                     left: 0,

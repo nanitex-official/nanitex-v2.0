@@ -37,7 +37,7 @@ export function Magnetic({ children, strength = 0.5 }: MagneticProps) {
 
     return (
         <div ref={ref} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} className="inline-block">
-            {cloneElement(children, { className: (children.props as any).className || "" })}
+            {cloneElement(children, { ...(children.props as any), className: (children.props as any).className || "" })}
         </div>
     );
 }

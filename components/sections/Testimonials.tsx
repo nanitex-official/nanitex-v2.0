@@ -139,7 +139,7 @@ export function Testimonials() {
             {/* Morphing Blobs */}
             <div className="absolute inset-0 pointer-events-none">
                 <div className="testimonial-blob absolute top-[25%] left-[20%] w-[300px] h-[300px] bg-primary/8 blur-[80px] rounded-full" />
-                <div className="testimonial-blob absolute bottom-[30%] right-[25%] w-[320px] h-[320px] bg-primary/10 blur-[100px] rounded-full" />
+                <div className="testimonial-blob absolute bottom-[30%] right-[25%] w-[320px] h-80 bg-primary/10 blur-[100px] rounded-full" />
             </div>
 
             {/* Floating Quote Symbols */}

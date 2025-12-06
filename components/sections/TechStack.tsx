@@ -232,7 +232,7 @@ export function TechStack() {
             {/* Morphing Blobs */}
             <div className="absolute inset-0 pointer-events-none">
                 <div className="tech-blob absolute top-[15%] right-[20%] w-[280px] h-[280px] bg-primary/12 blur-[90px] rounded-full" />
-                <div className="tech-blob absolute bottom-[25%] left-[25%] w-[320px] h-[320px] bg-primary/10 blur-[110px] rounded-full" />
+                <div className="tech-blob absolute bottom-[25%] left-[25%] w-[320px] h-80 bg-primary/10 blur-[110px] rounded-full" />
                 <div className="tech-blob absolute top-[60%] right-[35%] w-[200px] h-[200px] bg-primary/8 blur-[70px] rounded-full" />
             </div>
 
@@ -257,7 +257,7 @@ export function TechStack() {
                 <BrainCircuit className="tech-float-icon absolute top-[70%] left-[70%] w-8 h-8 text-primary" />
             </div>
 
-            <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent" />
+            <div className="absolute top-0 left-0 w-full h-px bg-linear-to-r from-transparent via-primary/20 to-transparent" />
 
             <div className="max-w-7xl mx-auto px-6 relative z-10">
                 <div className="text-center mb-20 stack-title">

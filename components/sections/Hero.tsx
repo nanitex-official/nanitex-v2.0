@@ -164,7 +164,7 @@ export function Hero() {
                 </h2>
                 <h1 className="hero-text text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-foreground mb-8 leading-[1.1]">
                     Empower Your Business<br />
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-foreground to-primary inline-block animate-pulse">Every Step of the Way</span>
+                    <span className="text-transparent bg-clip-text bg-linear-to-r from-foreground to-primary inline-block animate-pulse">Every Step of the Way</span>
                 </h1>
                 <p className="hero-text text-lg md:text-xl text-muted max-w-2xl mx-auto mb-10 leading-relaxed">
                     Whether it's optimizing IT infrastructure, enhancing software, web, and app development,

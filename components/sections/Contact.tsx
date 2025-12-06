@@ -11,7 +11,7 @@ gsap.registerPlugin(ScrollTrigger);
 export function Contact() {
     const containerRef = useRef<HTMLDivElement>(null);
     const formRef = useRef<HTMLFormElement>(null);
-    const mapRef = useRef<HTMLDivElement>(null);
+    const mapRef = useRef<HTMLIFrameElement>(null);
 
     useGSAP(() => {
         // Set initial state for animations
@@ -127,7 +127,7 @@ export function Contact() {
 
             {/* Morphing Blobs */}
             <div className="contact-blob absolute top-[20%] left-[20%] w-[300px] h-[300px] bg-primary/8 blur-[80px] rounded-full pointer-events-none" />
-            <div className="contact-blob absolute bottom-[20%] right-[25%] w-[320px] h-[320px] bg-primary/10 blur-[100px] rounded-full pointer-events-none" />
+            <div className="contact-blob absolute bottom-[20%] right-[25%] w-[320px] h-80 bg-primary/10 blur-[100px] rounded-full pointer-events-none" />
 
             <div className="max-w-7xl mx-auto px-6 relative z-10">
                 <div className="text-center mb-20 contact-header">
